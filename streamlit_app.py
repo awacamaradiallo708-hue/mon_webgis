@@ -1,6 +1,5 @@
 # ============================================================
 # DASHBOARD WEBGIS — SUIVI DES PLANTATIONS LOUGA–BANDEGNE
-# Version finale — cohérente avec le mémoire (mai–juillet 2026, n=96)
 # ============================================================
 
 import streamlit as st
